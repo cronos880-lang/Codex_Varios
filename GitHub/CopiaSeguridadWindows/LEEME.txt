@@ -1,0 +1,20 @@
+﻿Copia de seguridad de GitHub para Windows
+
+1. Extrae todos los archivos del ZIP en la misma carpeta.
+2. Haz doble clic en «Hacer copia de GitHub.cmd».
+3. Elige la carpeta de destino. Puedes elegir directamente un USB o disco externo.
+4. Si quieres dos copias, selecciona Sí y elige una segunda carpeta.
+
+El programa usa tu sesión de GitHub CLI. Si hace falta iniciar sesión, te indicará
+cómo continuar en el navegador. Requiere Git para Windows, Git LFS 3.7 o posterior
+y GitHub CLI (gh). Si ya hiciste la copia manual, puedes usar lo que ya instalaste.
+
+Cada ejecución crea una carpeta nueva con la fecha. Incluye los repositorios
+de la cuenta autenticada, sus ramas, etiquetas, historial y objetos de Git LFS.
+Comprueba cada espejo y prueba a restaurar un repositorio con una rama por defecto.
+Si eliges dos destinos, compara los archivos con SHA-256 tras la segunda copia.
+Consulta informe.txt para ver el resultado. Una carpeta con el sufijo _incompleta
+indica que esa copia no llegó a verificarse por completo.
+
+Los datos que GitHub guarda aparte, como incidencias, comentarios de pull requests,
+wikis y archivos adjuntos a Releases, quedan fuera de esta copia.
